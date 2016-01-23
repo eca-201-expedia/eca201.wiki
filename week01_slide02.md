@@ -9,6 +9,6 @@
 ### point 3
 
 ***
-[[ Prev | slide01 ]] | [[ Top | slide02 ]] | [[ Next | slide03 ]]
+[[ Prev | week01_slide01 ]] | [[ Top | week01_slide02 ]] | [[ Next | week01_slide03 ]]
 
 [[ Home | Home ]]
