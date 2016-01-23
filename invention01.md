@@ -1,0 +1,2 @@
+# [jinja2](http://jinja.pocoo.org/docs/dev/) for wiki markup
+ * jinja2 is a python templating language commonly used for MVC webapps, but can be reused here to templatize the mardown for class material.
