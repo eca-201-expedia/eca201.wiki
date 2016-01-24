@@ -6,6 +6,6 @@ Programs are built to achieve a goal. The computer doesn’t care what it is ins
 
 ***
 
-[[ Prev | week01_topic06 ]] | [[ Top | week01_topic07 ]] | [[ Next | week01_topic08 ]]
+[[ Prev | week01_topic07 ]] | [[ Top | week01_topic08 ]] | [[ Next | week01_topic09 ]]
 
 [[ Home | week01 ]]
