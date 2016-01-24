@@ -1,5 +1,5 @@
 ### Classes help build the blocks
-* An empty body isn't real exciting for a new class, but its nice to [*stub in*](https://en.wikipedia.org/wiki/Method_stub) a new idea and keep the code compiling
+* An empty body isn't real exciting for a new class, but its nice to [*stub in*](https://en.wikipedia.org/wiki/Method_stub) a new idea and keep the code runnable
 * Before entering the brave new world of writing your own custom classes, take a look at some default behavior
 * The following block of code introduces the idea of *private* methods and variables
     * [ __underbar_underbar ](https://docs.python.org/2/tutorial/classes.html#private-variables-and-class-local-references)
