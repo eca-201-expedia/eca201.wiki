@@ -30,6 +30,8 @@
 7. Convert the csv to xlsx and email to mschober@expedia.com.
    * subject: [eca201] - week1 homework
 
+---
+
 ### Example Run
    ```
    (env)
