@@ -1,4 +1,4 @@
-# Slide 6 - Classes
+# Topic 6 - Classes
 
 ### point 1
  * idea 1

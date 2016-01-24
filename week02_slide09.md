@@ -1,4 +1,4 @@
-# Slide 9 - Classes
+# Topic 9 - Classes
 
 ### point 1
  * idea 1
