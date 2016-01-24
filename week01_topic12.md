@@ -8,6 +8,6 @@ too much for the topics covered.
 
 ***
 
-[[ Prev | week01_topic011 ]] | [[ Top | week01_topic12 ]] | [[ Next | week01_topic13 ]]
+[[ Prev | week01_topic11 ]] | [[ Top | week01_topic12 ]] | [[ Next | week01_topic13 ]]
 
 [[ Home | week12 ]]
