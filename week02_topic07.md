@@ -1,4 +1,5 @@
 ### Introducing __init__, self, and methods
+
 * `__init__`
     * a private method inherited from object that sets class attributes
 
@@ -6,7 +7,7 @@
 class Example:
     def __init__(self, print_param):
         self.print_param = print_param
----
+```
 
 * the `def` keyword has a similar purpose to the `class` keyword
     * it creates a local namespace for a function
