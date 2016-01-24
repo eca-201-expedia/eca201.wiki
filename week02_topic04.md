@@ -10,4 +10,4 @@
 ***
 [[ Prev | week02_topic03 ]] | [[ Top | week02_topic04 ]] | [[ Next | week02_topic05 ]]
 
-[[ Home | Home ]]
+[[Home | week02 | Home ]]

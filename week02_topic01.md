@@ -37,4 +37,4 @@ class HelloObjectWorld(object):
 
 [[ Top | week02_topic01 ]] | [[ Next | week02_topic02 ]]
 
-[[ Home | Home ]]
+[[Home | week02 | Home ]]
