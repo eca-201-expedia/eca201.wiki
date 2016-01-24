@@ -1,4 +1,4 @@
-# Table of Contents - week 1
+# Table of Contents - week 2
 * [[ Topic 1 | week02_topic01 ]] - Hello Object World
 * [[ Topic 2 | week02_topic02 ]] - The previous class definition introduces two new keywords
 * [[ Topic 3 | week02_topic03 ]] - Classes help build blocks
