@@ -1,4 +1,4 @@
-# pip installs packages
+# [pip installs packages](https://pip.pypa.io/en/stable/installing/)
 
 * **wikipedia:** pip is a recursive acronym that can stand for either "Pip Installs Packages" or "Pip Installs Python
 * **wikipedia:** pip is a package management system used to install and manage software packages written in Python
