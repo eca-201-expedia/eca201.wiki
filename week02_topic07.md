@@ -6,12 +6,13 @@
 ```python
 class Employee:
     def __init__(self, name):
-    """
-    The name parameter gets assigned a value during instantiation.
-    eg
-    Employee("a name")
-    """
+        """
+        The name parameter gets assigned a value during instantiation.
+        eg
+        Employee("a name")
+        """
         self._name = name
+
     def __str__(self):
         return "My name is %s" + #fixme
 ```
