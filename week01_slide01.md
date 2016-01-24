@@ -35,6 +35,6 @@ class HelloObjectWorld(object):
 
 ***
 
-[[ Top | week01_slide01 ]] | [[ Next | week01_slide02 ]]
+[[ Top | week02_slide01 ]] | [[ Next | week02_slide02 ]]
 
 [[ Home | Home ]]

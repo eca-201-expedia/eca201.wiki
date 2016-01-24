@@ -8,6 +8,6 @@
 ### point 3
 
 ***
-[[ Prev | week01_slide04 ]] | [[ Top | week01_slide05 ]] | [[ Next | week01_slide06 ]]
+[[ Prev | week02_slide04 ]] | [[ Top | week02_slide05 ]] | [[ Next | week02_slide06 ]]
 
 [[ Home | Home ]]

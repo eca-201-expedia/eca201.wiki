@@ -38,6 +38,6 @@ if __name__ == "__main__":
 
 ***
 
-[[ Prev | week01_slide02 ]] | [[ Top | week01_slide03 ]] | [[ Next | week01_slide04 ]]
+[[ Prev | week02_slide02 ]] | [[ Top | week02_slide03 ]] | [[ Next | week02_slide04 ]]
 
 [[ Home | Home ]]

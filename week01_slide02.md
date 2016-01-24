@@ -13,6 +13,6 @@
 
 ***
 
-[[ Prev | week01_slide01 ]] | [[ Top | week01_slide02 ]] | [[ Next | week01_slide03 ]]
+[[ Prev | week02_slide01 ]] | [[ Top | week02_slide02 ]] | [[ Next | week02_slide03 ]]
 
 [[ Home | Home ]]
