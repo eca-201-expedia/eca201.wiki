@@ -10,9 +10,9 @@
 class HelloToStringInheritance(object):
     def __str__(self):
         """
-        Underbar underbar methods (__methodname__) are a convention for methods
+        Underbar underbar methods (__methodname) are a convention for methods
         belonging to a class. Some class methods are inherited from the parent
-        type Object. You can see the parent hierarchy by doing
+        type Object. They usually have __inherited__. You can see the parent hierarchy by doing
         ObjectType.__bases
         eg
         HelloToStringInheritance.__bases__
