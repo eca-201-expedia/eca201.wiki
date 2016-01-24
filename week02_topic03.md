@@ -33,6 +33,13 @@ class HelloToStringInheritance(object):
         return self.__str__()
 ```
 
+* now take a moment to reflect on what the `__str__` and `__repr__` docstrings are explaining
+* and remember `__str__`
+    * executes when a print statment is used
+* and `__repr__` happens
+    * when the interpreter sees a variable standing alone
+
+
 ***
 
 [[ Prev | week02_topic02 ]] | [[ Top | week02_topic03 ]] | [[ Next | week02_topic04 ]]
