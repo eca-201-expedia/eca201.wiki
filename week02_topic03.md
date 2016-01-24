@@ -31,9 +31,6 @@ class HelloToStringInheritance(object):
         __repr__ delegate to __str__ both styles will print the same thing.
         """
         return self.__str__()
-if __name__ == "__main__":
-    hi =  HelloWorld()
-    print hi
 ```
 
 ***
