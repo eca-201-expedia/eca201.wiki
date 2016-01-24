@@ -1,13 +1,43 @@
-# Slide 3 - Classes
+### Classes help build blocks
+* An empty body isn't real exciting for a new class, but its nice to [*stub in*](https://en.wikipedia.org/wiki/Method_stub) a new idea and keep the code compiling
+* Before entring the brave new world of writing your own custom classes, take a look at some default behavior
+* The following block of code introduces the idea of *private* methods and variables
+    * [ __underbar_underbar ](https://docs.python.org/2/tutorial/classes.html#private-variables-and-class-local-references)
+* copy/paste the code block into a python shell
+* run `help(HelloToStringInheritance)` to see the help page
 
-### point 1
- * idea 1
- * idea 2
-
-### point 2
-### point 3
+```python
+class HelloToStringInheritance(object):
+    def __str__(self):
+        """
+        Underbar underbar methods (__methodname__) are a convention for methods
+        belonging to a class. Some class methods are inherited from the parent
+        type Object. You can see the parent hierarchy by doing
+        ObjectType.__bases
+        eg
+        HelloToStringInheritance.__bases__
+        
+        This class inherits from the simple type object. 
+        Objec has a private method __str__ which can be overriden
+        to define how the object is printed.
+        """
+        return self.__class__.__name__
+    def __repr__(self):
+        """
+        The __str__ method is usig the classname as the string to return when printing.
+        What is __repr__ for then? Python does something different when you let the interpreter
+        inspect and display a variable without a print statement explicitly. This is the
+        representation of the object and calls the __repr__ method. By having
+        __repr__ delegate to __str__ both styles will print the same thing.
+        """
+        return self.__str__()
+if __name__ == "__main__":
+    hi =  HelloWorld()
+    print hi
+```
 
 ***
+
 [[ Prev | week01_slide02 ]] | [[ Top | week01_slide03 ]] | [[ Next | week01_slide04 ]]
 
 [[ Home | Home ]]
