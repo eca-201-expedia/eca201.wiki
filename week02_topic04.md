@@ -1,7 +1,7 @@
 ### Getting to create an object from a class
 * If you're itching to create your first class **Hold Tight!**
 * First we need to differentiate between an *instance/object* and a class
-* from [[ Hello Object World | week02_topic01 ]] we already know what a class is
+* from [[ two new keywords | week02_topic02 ]] we already know what a class is
 * an **instance** or an **object** is a *runtime* copy of the class definition
     * think of a rubber stamp as the class definition
     * copying the rubber pattern on a page with ink would be like creating an instance
