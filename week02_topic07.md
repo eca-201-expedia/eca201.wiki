@@ -4,9 +4,18 @@
     * a private method inherited from object that sets class attributes
 
 ```python
-class ExtendingToString:
-    def __init__(self, print_param):
-        self.print_param = print_param
+class Employee:
+    def __init__(self, name):
+    """
+    The name parameter gets assigned a value during instantiation.
+    eg
+    Employee("a name")
+    """
+        self.name = name
+```
+
+```python
+me = Employee("Michael")
 ```
 
 * the `def` keyword has a similar purpose to the `class` keyword
