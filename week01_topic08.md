@@ -1,4 +1,4 @@
-# Programming Paradigms
+# Object Oriented Mentality
 
 ![alt](https://drive.google.com/file/d/0B4FRY-g9zAndbGRGX1lxcjRTcjA/view?usp=sharing)
 
