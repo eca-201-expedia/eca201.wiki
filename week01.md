@@ -5,9 +5,10 @@
 * [[ Topic 4 | week01_topic04 ]] - Working a fist example
 * [[ Topic 5 | week01_topic05 ]] - Homework
 * [[ Topic 6 | week01_topic06 ]] - Fixes/Supplemental
-* [[ Topic 7 | week01_topic07 ]]
-* [[ Topic 8 | week01_topic08 ]]
-* [[ Topic 9 | week01_topic09 ]]
-* [[ Topic 10 | week01_topic10 ]]
-* [[ Topic 11 | week01_topic11 ]]
-* [[ Topic 12 | week01_topic12 ]]
+* [[ Topic 7 | week01_topic07 ]] - Programming Paradigms
+* [[ Topic 8 | week01_topic08 ]] - Object Oriented Mentality
+* [[ Topic 9 | week01_topic09 ]] - openpyxl
+* [[ Topic 10 | week01_topic10 ]] - Why Python?
+* [[ Topic 11 | week01_topic11 ]] - pip installs packages
+* [[ Topic 12 | week01_topic12 ]] - idle
+* [[ Topic 13 | week01_topic13 ]] - virtualenv
