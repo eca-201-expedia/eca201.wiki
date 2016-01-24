@@ -14,17 +14,16 @@
 2. Put the contents of `HelloToStringInheritance ` in the file
 3. Start an interactive python shell session.
 
-```bash
-python -i hello_world.py
-```
-
+    ```bash
+    python -i hello_world.py
+    ```
 4. Create your first instance!
 
-```python
-hi_all = HelloToStringInheritance()
-hi_all
-print hi_all
-```
+    ```python
+    hi_all = HelloToStringInheritance()
+    hi_all
+    print hi_all
+    ```
 
 ***
 
