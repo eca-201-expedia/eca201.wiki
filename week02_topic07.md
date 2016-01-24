@@ -11,7 +11,7 @@ class Employee:
     eg
     Employee("a name")
     """
-        self.name = name
+        self._name = name
 
     def __str__(self):
         return "My name is %s" + #fixme
