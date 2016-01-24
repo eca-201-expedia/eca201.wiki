@@ -1,14 +1,18 @@
+### The above class definition introduces two new keywords
+* the `class` keyword
+    * used to create a new [*namespace*](https://docs.python.org/2/tutorial/classes.html#python-scopes-and-namespaces) for methods and variables
 
-# Slide 2 - something
+    ###### When a class definition is entered, a new namespace is created, and used as the local scope -> [:tm:](https://docs.python.org/2/tutorial/classes.html#class-definition-syntax)
+* the `pass` keyword
+    * place holder when a class or method has an empty body
 
-### point 1
- * idea 1
- * idea 2
-
-### point 2
-### point 3
+    ###### Classes are a great way to *encapsulate* associated variables and functions
+    * code is easier to maintain by reusing small building blocks
+    * making the building blocks simple and focused on [*one concern*](https://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html) is ideal
+    * when building a solution the building blocks can be fit together to solve problems
 
 ***
+
 [[ Prev | week01_slide01 ]] | [[ Top | week01_slide02 ]] | [[ Next | week01_slide03 ]]
 
 [[ Home | Home ]]
