@@ -4,18 +4,19 @@
     * a private method inherited from object that sets class attributes
 
 ```python
-class Example:
+class ExtendingToString:
     def __init__(self, print_param):
         self.print_param = print_param
 ```
 
 * the `def` keyword has a similar purpose to the `class` keyword
     * it creates a local namespace for a function
-
 * all class methods have an explicit `self` parameter
     * the `self` parameter is used when referring to members (methods/attributes) of the class
-
-* methods are subroutines that are used to actuate behavior for the class and its instances
+* `methods` are subroutines that are used to actuate behavior for the class and its instances
+* copy/paste the ExtendingToString class into a new `module`
+    * `modules` are pythons way of describing a .py file (pronounced dot-pie or just pie file)
+* try to figure out how to add the print_param to the default print behavior
 
 ***
 
