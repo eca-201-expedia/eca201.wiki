@@ -8,6 +8,6 @@
 ### point 3
 
 ***
-[[ Prev | slide10 ]] | [[ Top | slide11 ]]
+[[ Prev | topic10 ]] | [[ Top | topic11 ]] | [[ Next | topic12 ]]
 
 [[ Home | Home ]]
