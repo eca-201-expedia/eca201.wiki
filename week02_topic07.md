@@ -12,7 +12,6 @@ class Employee:
         Employee("a name")
         """
         self._name = name
-
     def __str__(self):
         return "My name is %s" + #fixme
 ```
