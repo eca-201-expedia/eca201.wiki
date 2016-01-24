@@ -1,4 +1,4 @@
-### Getting to create an object from a class
+### Finally, creating a **new** class
 * If you're itching to create your first class **Hold Tight!**
 * First we need to differentiate between an *instance/object* and a class
 * from [[ two new keywords | week02_topic02 ]] we already know what a class is
