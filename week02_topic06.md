@@ -31,6 +31,6 @@ me = Employee("Michael")
 
 ***
 
-[[ Prev | week02_topic06 ]] | [[ Top | week02_topic07 ]] | [[ Next | week02_topic08 ]]
+[[ Prev | week02_topic05 ]] | [[ Top | week02_topic06 ]] | [[ Next | week02_topic07 ]]
 
 [[Home | week07 ]]
