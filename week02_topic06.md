@@ -20,6 +20,6 @@ python
 
 ***
 
-[[ Prev | week02_topic05 ]] | [[ Top | week02_topic06 ]] | [[ Next | week02_topic10 ]]
+[[ Prev | week02_topic05 ]] | [[ Top | week02_topic06 ]] | [[ Next | week02_topic07 ]]
 
 [[Home | week06 ]]
