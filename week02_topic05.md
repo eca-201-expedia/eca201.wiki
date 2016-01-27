@@ -1,7 +1,7 @@
 ### Introducing __init__, self, and methods
 
 * `__init__`
-    * a private method inherited from object that sets class attributes.
+    * A private method inherited from object that sets class attributes.
 
 ```python
 class Employee:
