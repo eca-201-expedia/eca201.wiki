@@ -7,7 +7,7 @@
     * Copying the rubber pattern on a page with ink would be like creating an instance.
     * One class can have many instances.
     * Creating instances is called *instantiation*.
-* So lets give it a try!
+* So lets give it a try.
 
 ### Instantiation
 1. Create a new file `hello_world.py`.
