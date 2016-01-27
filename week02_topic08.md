@@ -5,7 +5,8 @@
         * [Insalling Python Koans](https://github.com/gregmalcolm/python_koans#installing-python-koans)
         * [Getting Started](https://github.com/gregmalcolm/python_koans#getting-started)
 * [Sniffer](https://github.com/gregmalcolm/python_koans#sniffer-support) is **optional**
-* During 201 we'll try to get through 
+* During 201 we'll try to get through all twenty level 2 koans.
+* Next week we are going to cover the fisrt seven bolded ones.
   * suite.addTests(loader.loadTestsFromTestCase(**AboutClasses**))
   * suite.addTests(loader.loadTestsFromTestCase(**AboutNewStyleClasses**))
   * suite.addTests(loader.loadTestsFromTestCase(**AboutWithStatements**))
