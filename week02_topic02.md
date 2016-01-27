@@ -1,10 +1,10 @@
 ### The previous class definition introduces two new keywords
-* the `class` keyword
-    * used to create a new [*namespace*](https://docs.python.org/2/tutorial/classes.html#python-scopes-and-namespaces) for methods and variables
+* The `class` keyword
+    * used to create a new [*namespace*](https://docs.python.org/2/tutorial/classes.html#python-scopes-and-namespaces) for methods and variables.
 
-    ###### When a class definition is entered, a new namespace is created, and used as the local scope -> [:tm:](https://docs.python.org/2/tutorial/classes.html#class-definition-syntax)
-* the `pass` keyword
-    * used as a place holder when a class or method has an empty body
+    ###### When a class definition is entered, a new namespace is created, and used as the local scope -> [:tm:](https://docs.python.org/2/tutorial/classes.html#class-definition-syntax).
+* The `pass` keyword
+    * used as a place holder when a class or method has an empty body.
 
     ###### Classes are a great way to *encapsulate* associated variables and functions
     * code is easier to maintain by reusing small building blocks
