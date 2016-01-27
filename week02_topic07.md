@@ -12,7 +12,7 @@ class ExampleMethod(object):
     def __str__(self):
         return self.__class__.__name__
     def rocking_method(self, method_rockin_param):
-        return self.__str__ + " " + self.rockin_param + " " + method_rockin_param
+        return self.__str__() + " " + self.rockin_param + " " + method_rockin_param
 ```
 
 * If you want to use a print idea, you can morph the above block.
