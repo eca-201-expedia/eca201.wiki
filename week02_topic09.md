@@ -10,6 +10,6 @@
 
 
 ***
-[[ Prev | week02_topic09 ]] | [[ Top | week02_topic10 ]]
+[[ Prev | week02_topic08 ]] | [[ Top | week02_topic09 ]]
 
 [[Home | week02 ]]
