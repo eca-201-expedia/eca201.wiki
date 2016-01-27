@@ -1,7 +1,7 @@
 ### Introducing __init__, self, and methods
 
 * `__init__`
-    * a private method inherited from object that sets class attributes
+    * a private method inherited from object that sets class attributes.
 
 ```python
 class Employee:
@@ -20,14 +20,14 @@ class Employee:
 me = Employee("Michael")
 ```
 
-* the `def` keyword has a similar purpose to the `class` keyword
-    * it creates a local namespace for a function
-* all class methods have an explicit `self` parameter
-    * the `self` parameter is used when referring to members (methods/attributes) of the class
-* `methods` are subroutines that are used to actuate behavior for the class and its instances
-* copy/paste the ExtendingToString class into a new `module`
-    * `modules` are pythons way of describing a .py file (pronounced dot-pie or just pie file)
-* try to figure out how to add the print_param to the default print behavior
+* The `def` keyword has a similar purpose to the `class` keyword.
+    * It creates a local namespace for a function.
+* All class methods have an explicit `self` parameter.
+    * The `self` parameter is used when referring to members (methods/attributes) of the class.
+* `methods` are subroutines that are used to actuate behavior for the class and its instances.
+* copy/paste the ExtendingToString class into a new `module`.
+    * `modules` are pythons way of describing a .py file (pronounced dot-pie or just pie file).
+* Try to figure out how to add the print_param to the default print behavior.
 
 ***
 
