@@ -1,4 +1,4 @@
-### The previous class definition introduces two new keywords
+### Introducing two new keywords
 * The `class` keyword
     * used to create a new [*namespace*](https://docs.python.org/2/tutorial/classes.html#python-scopes-and-namespaces) for methods and variables.
 
