@@ -1,6 +1,10 @@
 ### Setting up python koans
-* From your FirstClass, lets add a method.
-* 
+* Follow the instructions from [python koans](https://github.com/gregmalcolm/python_koans#python-koans)
+    * Complete sections:
+        * [Downloading Python Koans](https://github.com/gregmalcolm/python_koans#downloading-python-koans)
+        * [Insalling Python Koans](https://github.com/gregmalcolm/python_koans#installing-python-koans)
+        * [Getting Started](https://github.com/gregmalcolm/python_koans#getting-started)
+* [Sniffer](https://github.com/gregmalcolm/python_koans#sniffer-support) is **optional**
 
 ***
 
