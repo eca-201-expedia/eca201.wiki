@@ -1,10 +1,8 @@
-### Classes help build the blocks
-* An empty body isn't real exciting for a new class, but its nice to [*stub in*](https://en.wikipedia.org/wiki/Method_stub) a new idea and keep the code runnable
-* Before entering the brave new world of writing your own custom classes, take a look at some default behavior
-* The following block of code introduces the idea of *private* methods and variables
-    * [ __underbar_underbar ](https://docs.python.org/2/tutorial/classes.html#private-variables-and-class-local-references)
-* copy/paste the code block into a python shell
-* run `help(HelloToStringInheritance)` to see the help page
+### Classes help build reusable blocks
+* An empty body isn't real exciting for a new class, but its nice to [*stub in*](https://en.wikipedia.org/wiki/Method_stub) a new idea and keep the code runnable.
+* Before entering the brave new world of writing your own custom classes, take a look at some default behavior.
+* The following block of code introduces the idea of *private* methods and variables. eg, [ __underbar_underbar ](https://docs.python.org/2/tutorial/classes.html#private-variables-and-class-local-references)
+* copy/paste the code block into a python shell.
 
 ```python
 class HelloToStringInheritance(object):
@@ -33,11 +31,13 @@ class HelloToStringInheritance(object):
         return self.__str__() + " added in __repr__" 
 ```
 
-* now take a moment to reflect on what the `__str__` and `__repr__` docstrings are explaining
-* and remember `__str__`
-    * executes when a print statment is used
-* and `__repr__` happens
-    * when the interpreter sees a variable standing alone
+:warning: **Disclaimer**,  I would recommend using newlines `'\n'` for new methods, and so would the python community based on the [style guide](https://www.python.org/dev/peps/pep-0008/), but pasting from here to there can break the tabs so I didn't.
+* Run `help(HelloToStringInheritance)` to see the help page.
+* Now take a moment to reflect on what the `__str__` and `__repr__` docstrings are explaining
+* And remember `__str__`
+    * executes when a print statment is used.
+* And `__repr__` happens
+    * when the interpreter sees a variable standing alone.
 
 
 ***
