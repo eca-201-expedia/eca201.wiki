@@ -8,7 +8,7 @@
 * During 201 we'll try to get through 
   * suite.addTests(loader.loadTestsFromTestCase(**AboutClasses**))
   * suite.addTests(loader.loadTestsFromTestCase(**AboutNewStyleClasses**))
-  * suite.addTests(loader.loadTestsFromTestCase(**AboutWithStatements*))
+  * suite.addTests(loader.loadTestsFromTestCase(**AboutWithStatements**))
   * suite.addTests(loader.loadTestsFromTestCase(**AboutMonkeyPatching**))
   * suite.addTests(loader.loadTestsFromTestCase(**AboutDiceProject**))
   * suite.addTests(loader.loadTestsFromTestCase(**AboutMethodBindings**))
