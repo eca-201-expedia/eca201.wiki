@@ -7,9 +7,9 @@
     * used as a place holder when a class or method has an empty body.
 
     ###### Classes are a great way to *encapsulate* associated variables and functions
-    * code is easier to maintain by reusing small building blocks
-    * making the building blocks simple and focused on [*one concern*](https://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html) is ideal
-    * when building a solution the building blocks can be fit together to solve problems
+    * Code is easier to maintain by reusing small building blocks.
+    * Making the building blocks simple and focused on [*one concern*](https://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html) is ideal.
+    * When building a solution the building blocks can be fit together to solve problems.
 
 ***
 
