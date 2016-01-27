@@ -28,6 +28,11 @@
   * suite.addTests(loader.loadTestsFromTestCase(AboutExtraCredit))
   * suite.addTests(loader.loadTestsFromTestCase(AboutRegex))
 
+Have to 
+
+```bash
+```
+
 ***
 
 [[ Prev | week02_topic07 ]] | [[ Top | week02_topic08 ]] | [[ Next | week02_topic09 ]]
