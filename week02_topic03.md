@@ -33,7 +33,7 @@ class HelloToStringInheritance(object):
 
 :warning: **Disclaimer**,  I would recommend using newlines `'\n'` for new methods, and so would the python community based on the [style guide](https://www.python.org/dev/peps/pep-0008/), but pasting from here to there can break the tabs so I didn't.
 * Run `help(HelloToStringInheritance)` to see the help page.
-* Now take a moment to reflect on what the `__str__` and `__repr__` docstrings are explaining
+* Now take a moment to reflect on what the `__str__` and `__repr__` docstrings are explaining.
 * And remember `__str__`
     * executes when a print statment is used.
 * And `__repr__` happens
