@@ -1,0 +1,17 @@
+
+Downloading Python Koans
+------------------------
+
+If running subversion
+
+    svn checkout  https://github.com/mschober/eca201/trunk/week3/python_koans
+
+Or
+
+    click the download_koans_ link
+
+.. _download_koans: https://github.com/mschober/ecapy101/raw/master/week2/python_koans-9f2d8bea.zip
+
+----
+
+`Prev <setup_python_koans>`_ | `Next <week03_topic03>`_
