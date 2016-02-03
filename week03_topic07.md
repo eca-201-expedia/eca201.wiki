@@ -1,14 +1,15 @@
 ## :hammer: about_asserts
 
-* The first several illustrate pythons flexible string options.
+* Assert Koans
 
 ```python
-test_double_quoted_strings_are_strings
-test_single_quoted_strings_are_also_strings
-test_triple_quote_strings_are_also_strings
-test_triple_single_quotes_work_too
-test_raw_strings_are_also_strings
-test_use_single_quotes_to_create_string_with_double_quotes
+test_a_better_way_of_asserting_equality
+test_assert_equality
+test_assert_truth
+test_assert_with_message
+test_fill_in_values
+test_that_sometimes_we_need_to_know_the_class_type
+test_that_unittest_asserts_work_the_same_way_as_python_asserts
 ```
 
 * Starting on this koan
