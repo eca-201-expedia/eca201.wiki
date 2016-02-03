@@ -37,4 +37,4 @@ You are now 51 koans and 6 lessons away from reaching enlightenment.
 Beautiful is better than ugly.
 ```
 
-[[ Prev | week03_topic07 ]] | [[ Next | week03_topic09 ]]
+[[ Prev | week03_topic05 ]] | [[ Next | week03_topic07 ]]
