@@ -14,4 +14,4 @@ Or
 
 ----
 
-`Prev <setup_python_koans>`_ | `Next <week03_topic03>`_
+`Prev <week03_topic01>`_ | `Next <week03_topic03>`_
