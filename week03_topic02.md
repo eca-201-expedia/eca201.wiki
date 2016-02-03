@@ -7,12 +7,12 @@
 
 ```python
 class ExampleMethod(object):
-    def __init__(self, rockin_param):
-        self._rockin_param = rockin_param
+    def __init__(self, rocking_param):
+        self._rocking_param = rocking_param
     def __str__(self):
         return self.__class__.__name__
-    def rocking_method(self, method_rockin_param):
-        return self.__str__() + " " + self.rockin_param + " " + method_rockin_param
+    def rocking_method(self, method_rocking_param):
+        return self.__str__() + " " + self._rocking_param + " " + method_rocking_param
 ```
 
 * If you want to use a print idea, you can morph the above block.
