@@ -19,7 +19,7 @@ test_that_sometimes_we_need_to_know_the_class_type
 ```
 
 * Things get a bit obscure.
-* Its a bit tricky to pass.
+* It's tricky to pass.
 * Fortunately Greg went into better detail [here]( http://bit.ly/__class__).
 
 [[ Prev | week03_topic06 ]] | [[ Next | week03_topic08 ]]
