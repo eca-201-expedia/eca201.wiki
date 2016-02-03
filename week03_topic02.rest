@@ -10,7 +10,7 @@ Or
 
     click the download_koans_ link
 
-.. _download_koans: https://github.com/mschober/ecapy101/raw/master/week2/python_koans-9f2d8bea.zip
+.. _download_koans: https://github.com/mschober/eca201/raw/master/week3/python_koans.zip
 
 ----
 
