@@ -59,6 +59,9 @@ def test_creating_properties_with_decorators_is_slightly_easier(self):
 * In particular track down where there is `_` and where there isn't.
 
 * Here is a fun one.
+* It introduces the new assert style `assertRaises`.
+* Exceptions in python are types, this assert expects the class definition to compare.
+* So don't convert it to a string using quotes, just use the CamelCase class name of the exception type.
 ```python
 class Dog5(object):
     def __init__(self, initial_name):
