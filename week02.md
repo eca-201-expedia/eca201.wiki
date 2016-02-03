@@ -6,5 +6,5 @@
 * [[ Topic 05 | week02_topic05 ]] - Introducing init, self, and methods
 * [[ Topic 06 | week02_topic06 ]] - Finally, creating a new class
 * [[ Topic 07 | week02_topic07 ]] - Adding a method
-* [[ Topic 08 | week02_topic08 ]] - Setting up python koans
-* [[ Topic 09 | week02_topic09 ]] - Homework
+* [[ Topic 08 | week02_topic08 ]] - Homework
+
