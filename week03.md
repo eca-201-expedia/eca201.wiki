@@ -7,3 +7,4 @@
 * [[ Topic 06 | week03_topic06 ]] - Koan focus list
 * [[ Topic 07 | week03_topic07 ]] - about_asserts
 * [[ Topic 08 | week03_topic08 ]] - about_classes
+* [[ Topic 09 | week03_topic09 ]] - Homework
