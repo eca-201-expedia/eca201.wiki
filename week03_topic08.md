@@ -28,7 +28,7 @@ test_you_can_also_access_the_value_out_using_getattr_and_dict
 ```
 
 * You get to see the new assert method `assertMatch`.
-* This does partial string matching, 
+* This does partial string matching.
 * Put some subset of the string in.
 
 * Decorators
