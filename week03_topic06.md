@@ -23,19 +23,19 @@ python contemplate_koans.py
 ```
 
 ```bash
-Thinking AboutStrings
-  test_double_quoted_strings_are_strings has damaged your karma.
+Thinking AboutAsserts
+  test_assert_truth has damaged your karma.
 
 You have not yet reached enlightenment ...
-  AssertionError: '-=> FILL ME IN! <=-' != True
+  AssertionError: False is not true
 
 Please meditate on the following code:
-  File "/Users/mschober/Documents/git/classes/ecapy101/ecapy101/week3/python_koans/koans/about_strings.py", line 11, in test_double_quoted_strings_are_strings
-    self.assertEqual(__, isinstance(string, basestring))
+  File "/Users/mschober/Documents/git/classes/eca201/eca201/week3/python_koans/koans/about_asserts.py", line 18, in test_assert_truth
+    self.assertTrue(False)  # This should be True
 
 
-You have completed 0 koans and 1 lessons.
-You are now 51 koans and 6 lessons away from reaching enlightenment.
+You have completed 0 koans and 0 lessons.
+You are now 63 koans and 38 lessons away from reaching enlightenment.
 
 Beautiful is better than ugly.
 ```
