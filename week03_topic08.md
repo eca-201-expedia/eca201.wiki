@@ -23,11 +23,12 @@ test_you_can_also_access_the_value_out_using_getattr_and_dict
 * Starting on this koan
 
 ```python
-test_that_sometimes_we_need_to_know_the_class_type
+    def test_classes_have_docstrings(self):
+        self.assertMatch(__, self.Dog.__doc__)
 ```
 
-* Things get a bit obscure.
-* It's tricky to pass.
-* Fortunately Greg went into better detail [here]( http://bit.ly/__class__).
+* You get to see the new assert method `assertMatch`.
+* This does partial string matching, 
+* Put some subset of the string in.
 
 [[ Prev | week03_topic07 ]] | [[ Next | week03_topic09 ]]
