@@ -58,4 +58,25 @@ def test_creating_properties_with_decorators_is_slightly_easier(self):
 * Stare at this class for a minute.
 * In particular track down where there is `_` and where there isn't.
 
+* Here is a fun one.
+```python
+class Dog5(object):
+    def __init__(self, initial_name):
+        self._name = initial_name
+
+    @property
+    def name(self):
+        return self._name
+
+def test_init_provides_initial_values_for_instance_variables(self):
+    fido = self.Dog5("Fido")
+    self.assertEqual(__, fido.name)
+
+def test_args_must_match_init(self):
+    self.assertRaises(___, self.Dog5)  # Evaluates self.Dog5()
+
+    # THINK ABOUT IT:
+    # Why is this so?
+```
+
 [[ Prev | week03_topic07 ]] | [[ Next | week03_topic09 ]]
