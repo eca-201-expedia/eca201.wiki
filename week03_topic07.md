@@ -1,14 +1,21 @@
 ## :hammer: about_asserts
 
-* The first several illustrate pythons flexible string options.
+> Test-driven development (TDD) is a software development process that relies on the repetition of a very short development cycle: first the developer writes an (initially failing) automated test case that defines a desired improvement or new function, then produces the minimum amount of code to pass that test, and finally refactors the new code to acceptable standards. Kent Beck, who is credited with having developed or 'rediscovered'[1] the technique, stated in 2003 that TDD encourages simple designs and inspires confidence.[2]
+
+> Test-driven development is related to the test-first programming concepts of extreme programming, begun in 1999,[3] but more recently has created more general interest in its own right. [[wikipedia](https://en.wikipedia.org/wiki/Test-driven_development)]
+
+* TDD is worth plugging this early in the game. 
+* All the exercises in `python_koans` use unit tests.
+* An assert is a way to expect a result based on a given code function/method.
 
 ```python
-test_double_quoted_strings_are_strings
-test_single_quoted_strings_are_also_strings
-test_triple_quote_strings_are_also_strings
-test_triple_single_quotes_work_too
-test_raw_strings_are_also_strings
-test_use_single_quotes_to_create_string_with_double_quotes
+test_a_better_way_of_asserting_equality
+test_assert_equality
+test_assert_truth
+test_assert_with_message
+test_fill_in_values
+test_that_sometimes_we_need_to_know_the_class_type
+test_that_unittest_asserts_work_the_same_way_as_python_asserts
 ```
 
 * Starting on this koan
