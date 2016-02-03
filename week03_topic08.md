@@ -22,4 +22,4 @@ test_that_sometimes_we_need_to_know_the_class_type
 * It's tricky to pass.
 * Fortunately Greg went into better detail [here]( http://bit.ly/__class__).
 
-[[ Prev | week03_topic06 ]] | [[ Next | week03_topic08 ]]
+[[ Prev | week03_topic07 ]] | [[ Next | week03_topic09 ]]
