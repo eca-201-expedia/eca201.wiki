@@ -21,5 +21,3 @@ python
 ***
 
 [[ Next | week03_topic02 ]]
-
-[[Home | week03 ]]
