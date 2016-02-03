@@ -32,7 +32,7 @@ test_you_can_also_access_the_value_out_using_getattr_and_dict
 * Put some subset of the string in.
 
 * Decorators use the `@` symbol to enhance the functionality of a method.
-* Don't stress about the behind the scenes magic of these decorators for name.
+* Don't stress about the behind the scenes magic of these decorators for the `name` attribute on `fido`.
 * Just focus on what the result is when working with `fido`.
 
 ```python
