@@ -35,4 +35,4 @@ FPIP. So here's a little plug for their very cool Python podcast:
 
 ----
 
-`Prev <week03_topic03>`_ | `Next <week03_topic05>`_
+`Prev <week03_topic05>`_ | `Next <week03_topic07>`_
