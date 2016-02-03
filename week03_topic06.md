@@ -5,12 +5,15 @@ python show_koans.y
 ```
 
 ```bash
-koans/about_strings.py
-koans/about_none.py
-koans/about_control_statements.py
-koans/about_true_and_false.py
-koans/about_lists.py
-koans/about_list_assignments.py
+koans/about_asserts.py
+koans/about_classes.py
+koans/about_new_style_classes.py
+koans/about_with_statements.py
+koans/about_monkey_patching.py
+koans/about_dice_project.py
+koans/about_method_bindings.py
+koans/about_decorating_with_functions.py
+koans/about_decorating_with_classes.py
 ```
 
 ## Run the koans
