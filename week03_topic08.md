@@ -31,7 +31,9 @@ test_you_can_also_access_the_value_out_using_getattr_and_dict
 * This does partial string matching.
 * Put some subset of the string in.
 
-* Decorators
+* Decorators use the `@` symbol to enhance the functionality of a method.
+* Don't stress about the behind the scenes magic of these decorators for name.
+* Just focus on what the result is when working with `fido`.
 
 ```python
 class Dog4(object):
@@ -52,5 +54,8 @@ def test_creating_properties_with_decorators_is_slightly_easier(self):
     fido.name = "Fido"
     self.assertEqual(__, fido.name)
 ```
+
+* Stare at this class for a minute.
+* In particular track down where there is `_` and where there isn't.
 
 [[ Prev | week03_topic07 ]] | [[ Next | week03_topic09 ]]
