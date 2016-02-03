@@ -7,13 +7,6 @@ python show_koans.py
 ```bash
 koans/about_asserts.py
 koans/about_classes.py
-koans/about_new_style_classes.py
-koans/about_with_statements.py
-koans/about_monkey_patching.py
-koans/about_dice_project.py
-koans/about_method_bindings.py
-koans/about_decorating_with_functions.py
-koans/about_decorating_with_classes.py
 ```
 
 ## Run the koans
