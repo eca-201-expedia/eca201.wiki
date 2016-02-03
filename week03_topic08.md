@@ -31,4 +31,27 @@ test_you_can_also_access_the_value_out_using_getattr_and_dict
 * This does partial string matching, 
 * Put some subset of the string in.
 
+* Decorators
+
+```python
+    class Dog4(object):
+        def __init__(self):
+            self._name = None
+
+        @property
+        def name(self):
+            return self._name
+
+        @name.setter
+        def name(self, a_name):
+            self._name = a_name
+
+    def test_creating_properties_with_decorators_is_slightly_easier(self):
+        fido = self.Dog4()
+
+        fido.name = "Fido"
+        self.assertEqual(__, fido.name)
+
+```
+
 [[ Prev | week03_topic07 ]] | [[ Next | week03_topic09 ]]
