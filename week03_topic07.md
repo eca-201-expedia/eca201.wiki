@@ -52,4 +52,4 @@ len(string)
 
 
 
-[[ Prev | week03_topic08 ]] | [[ Next | week03_topic10 ]]
+[[ Prev | week03_topic06 ]] | [[ Next | week03_topic08 ]]
