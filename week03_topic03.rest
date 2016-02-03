@@ -25,4 +25,4 @@ a taste of Test Driven Development (TDD).
 
 ----
 
-`Next <week03_topic02>`_ | `Next <week03_topic04>`_
+`Prev <week03_topic02>`_ | `Next <week03_topic04>`_
