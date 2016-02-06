@@ -1,6 +1,6 @@
-### Breaking back into openpyxl
+## Breaking back into openpyxl
 
-##### Beginning with an exercise.
+###### Beginning with an exercise1
 1. Navigate to your class folder.
 2. Download 
 
