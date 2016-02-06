@@ -1,6 +1,6 @@
 ## Multi-file programming
 
-###### Using python's `import`
+###### Using :snake:'s `import`
 1. Navigate to your class folder.
 2. Download 
 
