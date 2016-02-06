@@ -1,6 +1,6 @@
 ## Multi-file programming
 
-###### Using pythons' `import`
+###### Using python's `import`
 1. Navigate to your class folder.
 2. Download 
 
