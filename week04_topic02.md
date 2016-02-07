@@ -2,7 +2,7 @@
 
 ###### Beginning with an exercise
 1. Navigate to your class folder.
-2. Download <thelink>.
+2. Download [homework.zip](https://github.com/mschober/eca201/raw/master/week4/homework.zip).
 3. Open `csv_to_xlsx.py` and `xlsconv.py`.
 
 * Remember from [week01]() we imported csv files with.
