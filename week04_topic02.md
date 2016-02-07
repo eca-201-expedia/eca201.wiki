@@ -51,7 +51,9 @@ print "Success!"
     * This means start at the top of the file.
     * Run each line till you get to the bottom.
 * How can we transform the internet solution into an `object oriented` approach?
-
+* Lets start by dusting off all the OOP skills we've gained up to this point by completing the excercise.
+###### Exercise: Fill in all the `#fixmes` and run `csv_to_xlsx.py` to convert a csv to xlsx.
+1. 
 ###### csv_to_xlsx.py
 ```python
 import sys
