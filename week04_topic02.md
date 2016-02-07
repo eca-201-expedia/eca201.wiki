@@ -1,6 +1,6 @@
 ## Breaking back into openpyxl
 
-###### Beginning with an exercise1
+###### Beginning with an exercise
 1. Navigate to your class folder.
 2. Download <thelink>.
 3. Open `csv_to_xlsx.py` and `xlsconv.py`.
