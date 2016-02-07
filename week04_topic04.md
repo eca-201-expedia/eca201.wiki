@@ -27,7 +27,7 @@
     ```
 * Hmm, needs to return a `wb` and a `ws`?
 * We'll press forward using a new python technique to return two objects.
-* This will get refactored out with the class __init__ method anyway.
+* This will get refactored out with the class `__init__` method anyway.
 
     ```python
     def create_workbook(title):
