@@ -22,16 +22,72 @@
         ```bash
         python csv_to_xlsx.py src_file.csv src_file.xlsx
         ```
-* Step 2
-    * Instead lest directly import the `hello` function.
-    * For this use the `from` keyword.
+* Step 2 Move all the logic and external imports to module.
+    * Move the following the code blocks to the class.
+    * Imports
 
         ```python
-        from hello_world import hello
-        dir()
-        hello()
+        import csv
+        from openpyxl import Workbook
+        from openpyxl.cell import get_column_letter
+        import sys
         ```
-    * When imports complete it is as if the code was written in the current module.
+    * Logic
+
+        ```python
+        dest_filename = r"{0}".format(tgt_file)
+
+        f = open(r'{0}'.format(src_file), 'rU')
+
+        #csv.register_dialect('colons', delimiter=':')
+
+        #reader = csv.reader(f, dialect='colons')
+        reader = csv.reader(f)
+
+        wb = Workbook()
+
+        ws = wb.worksheets[0]
+        ws.title = "output.xlsx"
+
+        print "The source file is %s" % src_file
+        print "The target file is %s" % tgt_file
+
+        print "Begin converting to xlsx..."
+        for row_index, row in enumerate(reader):
+            for column_index, cell in enumerate(row):
+                column_letter = get_column_letter((column_index + 1)) 
+                ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+
+        print "Saving the converted file..."
+        wb.save(filename = dest_filename)
+        ```
+
+    * Looking at the steps we it seems we need to...
+        1. Create a reader.
+        2. Create a workbook and worksheet.
+        3. Convert the file in a loop.
+        4. Save the file.
+    * Blocking out the methods in the class.
+
+        ```python
+        def create_reader():
+             pass
+        ```
+
+        ```python
+        def create_workbook():
+             pass
+        ```
+
+        ```python
+        def convert():
+             pass
+        ```
+
+        ```python
+        def save_workbook():
+             pass
+        ```
 
 ***
 
