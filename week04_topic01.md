@@ -1,6 +1,6 @@
 ## Multi-file programming
 
-> As programs become more involved it will be necessary to separate logic into different files. Python calls them `modules`. Once you break apart the program into modules you need a way to include them in your main or dependent modules. For this python uses `import`.
+> As programs become more involved it will be necessary to separate logic into different files. Python calls them `modules`. Once you break apart the program into modules you need a way to include them in your main or dependent modules. For this use `import`.
 
 ###### Using :snake:'s `import`
 * import function
