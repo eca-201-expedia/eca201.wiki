@@ -15,7 +15,7 @@
     4. Edit csv_to_xlsx.py and import the class.
 
         ```python
-        import xlsconv
+        from xlsconv import XlsConv
         ```
     5. Run the class and double check nothing broke.
 
