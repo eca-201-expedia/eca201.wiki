@@ -1,8 +1,25 @@
 ## Multi-file programming
 
+> As programs become more involved it will be necessary to separate logic into different files. Python calls them `modules`. Once you break apart the program into modules you need a way to include them in your main or dependent modules. For this python uses `import`.
+
 ###### Using :snake:'s `import`
-1. Navigate to your class folder.
-2. Download 
+* import
+    1. Navigate to your class folder.
+    2. Create a `hello_world.py`.
+    3. Make a hello function in the file.
+
+        ```python
+        def hello():
+            print "Hello world!"
+        ```
+    4. Now start a python shell.
+    5. `import` the `hello` function.
+
+        ```python
+        from hello_world import hello
+        dir(hello)
+        hello()
+        ```
 
 ```bash
 python
