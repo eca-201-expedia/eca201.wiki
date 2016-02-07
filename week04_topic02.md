@@ -4,8 +4,10 @@
 1. Navigate to your class folder.
 2. Start your virtualenv.
     1. `source venv/bin/activate` or `venv\Scripts\activate`
-2. Download [homework.zip](https://github.com/mschober/eca201/raw/master/week4/homework.zip).
-3. Open `csv_to_xlsx.py` and `xlsconv.py`.
+3. Download [homework.zip](https://github.com/mschober/eca201/raw/master/week4/homework.zip).
+4. Extract in the class folder.
+5. `cd homework`
+3. Open `csv_to_xlsx.py` and `xlsconv.py` with notepad++ or another editor.
 
 * Remember from [week01]() we imported csv files with.
 
