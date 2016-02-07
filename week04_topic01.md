@@ -3,7 +3,7 @@
 > As programs become more involved it will be necessary to separate logic into different files. Python calls them `modules`. Once you break apart the program into modules you need a way to include them in your main or dependent modules. For this python uses `import`.
 
 ###### Using :snake:'s `import`
-* import
+* import function
     1. Navigate to your class folder.
     2. Create a `hello_world.py`.
     3. Make a hello function in the file.
@@ -13,13 +13,23 @@
             print "Hello world!"
         ```
     4. Now start a python shell.
-    5. `import` the `hello` function.
+    5. `import` the `hello_world` module.
 
         ```python
-        from hello_world import hello
-        dir(hello)
-        hello()
+        import hello_world
+        dir(hello_world)
+        hello_world.hello()
         ```
+* In this case the hello_world module was imported.
+* You have to specify the module.function in this case.
+* Instead lest directly import the `hello` function.
+* For this use the `from` keyword.
+
+    ```python
+    from hello_world import hello
+    dir()
+    hello()
+    ```
 
 ```bash
 python
