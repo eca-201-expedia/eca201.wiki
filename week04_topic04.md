@@ -50,21 +50,38 @@
             column_letter = get_column_letter((column_index + 1)) 
             ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
     ```
-* Hmm, needs to return a `wb` and a `ws`?
-* We'll press forward using a new python technique to return two objects.
-* This will get refactored out with the class `__init__` method anyway.
+* Needs `src_file`, `tgt_file`, `ws`, `reader`
+* Should return the `ws`
 
     ```python
-    def create_workbook(title):
-        wb = Workbook()
-        ws = wb.worksheets[0]
-        ws.title = title
-        return (wb, ws)
+    def convert(src_file, tgt_file, ws, reader):
+        print "The source file is %s" % src_file
+        print "The target file is %s" % tgt_file
+
+        print "Begin converting to xlsx..."
+        for row_index, row in enumerate(reader):
+             for column_index, cell in enumerate(row):
+                 column_letter = get_column_letter((column_index + 1)) 
+                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+        return ws
+
     ```
-        ```python
-        def convert():
-             pass
-        ```
+###### save_workbook
+* Looking at the save code.
+
+    ```python
+    print "Saving the converted file..."
+    wb.save(filename = dest_filename)
+    ```
+* Use `tgt_file` for `dest_filename`.
+* Pass `wb` as well.
+* Return the wb.
+
+    ```python
+    def save_workbook(wb, tgt_file):
+        wb.save(filename=tgt_file)
+        retrun wb
+    ```
 ***
 
 [[ Prev | week04_topic03 ]] | [[ Next | week04_topic05 ]]
