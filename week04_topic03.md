@@ -3,25 +3,25 @@
 > Getting the procedural code from the web to look object oriented takes a series of transformations. Keeping the functionality of the code the same, but changing the structure and layout of the code is referred to as [*refactoring*](https://en.wikipedia.org/wiki/Code_refactoring).
 
 ###### Refactoring procedural to OO in steps
-* Step 1
+* Step 1 make a new class and module and import it.
     1. Navigate to your class folder.
-    2. Create a `hello_world.py`.
-    3. Make a hello function in the file.
+    2. Create a `xlsconv.py`.
+    3. Edit xlsconv.py and add a class stub with pass.
 
         ```python
-        def hello():
-            print "Hello world!"
+        class XlsConv(object):
+            pass
         ```
-    4. Now start a python shell.
-    5. `import` the `hello_world` module.
+    4. Edit csv_to_xlsx.py and import the class.
 
         ```python
-        import hello_world
-        dir(hello_world)
-        hello_world.hello()
+        import xlsconv
         ```
-    * In this case the hello_world module was imported.
-    * You have to specify the module.function in this case.
+    5. Run the class and double check nothing broke.
+
+        ```bash
+        python csv_to_xlsx.py src_file.csv src_file.xlsx
+        ```
 * Step 2
     * Instead lest directly import the `hello` function.
     * For this use the `from` keyword.
