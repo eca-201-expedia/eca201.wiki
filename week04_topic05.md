@@ -16,31 +16,31 @@
 * `xlsconv.py`
 
     ```python
-class XlsConv(object):
-    def create_reader(src_file):
-        f = open(r'{0}'.format(src_file), 'rU')
-        return csv.reader(f)
+    class XlsConv(object):
+        def create_reader(src_file):
+            f = open(r'{0}'.format(src_file), 'rU')
+            return csv.reader(f)
 
-    def create_workbook(title):
-        wb = Workbook()
-        ws = wb.worksheets[0]
-        ws.title = title
-        return (wb, ws)
+        def create_workbook(title):
+            wb = Workbook()
+            ws = wb.worksheets[0]
+            ws.title = title
+            return (wb, ws)
 
-    def convert(src_file, tgt_file, ws, reader):
-        print "The source file is %s" % src_file
-        print "The target file is %s" % tgt_file
+        def convert(src_file, tgt_file, ws, reader):
+            print "The source file is %s" % src_file
+            print "The target file is %s" % tgt_file
 
-        print "Begin converting to xlsx..."
-        for row_index, row in enumerate(reader):
-             for column_index, cell in enumerate(row):
-                 column_letter = get_column_letter((column_index + 1)) 
-                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
-        return ws
+            print "Begin converting to xlsx..."
+            for row_index, row in enumerate(reader):
+                 for column_index, cell in enumerate(row):
+                     column_letter = get_column_letter((column_index + 1)).
+                     ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+            return ws
 
-    def save_workbook(wb, tgt_file):
-        wb.save(filename=tgt_file)
-        retrun wb
+        def save_workbook(wb, tgt_file):
+            wb.save(filename=tgt_file)
+            retrun wb
     ```
 
 * The first step in transforming the list of methods into a class is wrap it in a class.
