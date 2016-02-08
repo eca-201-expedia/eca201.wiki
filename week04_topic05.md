@@ -47,17 +47,21 @@
 
     ```python
     class XlsConv(object):
-        def create_reader(src_file):
+
+        def __init__(self):
+            pass
+
+        def create_reader(self, src_file):
             f = open(r'{0}'.format(src_file), 'rU')
             return csv.reader(f)
 
-        def create_workbook(title):
+        def create_workbook(self, title):
             wb = Workbook()
             ws = wb.worksheets[0]
             ws.title = title
             return (wb, ws)
 
-        def convert(src_file, tgt_file, ws, reader):
+        def convert(self, src_file, tgt_file, ws, reader):
             print "The source file is %s" % src_file
             print "The target file is %s" % tgt_file
 
@@ -68,7 +72,7 @@
                      ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
             return ws
 
-        def save_workbook(wb, tgt_file):
+        def save_workbook(self, wb, tgt_file):
             wb.save(filename=tgt_file)
             retrun wb
     ```
