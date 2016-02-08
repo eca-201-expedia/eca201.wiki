@@ -16,6 +16,7 @@
 * `xlsconv.py`
 
     ```python
+class XlsConv(object):
     def create_reader(src_file):
         f = open(r'{0}'.format(src_file), 'rU')
         return csv.reader(f)
@@ -41,6 +42,11 @@
         wb.save(filename=tgt_file)
         retrun wb
     ```
+
+* The first step in transforming the list of methods into a class is wrap it in a class.
+* So wrapping in a class.
+
+
 
 ***
 
