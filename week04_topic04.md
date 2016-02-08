@@ -1,4 +1,4 @@
-## Implementing
+## Implementing method stubs
 
 ###### create_reader
 * Looking at the reader code.
