@@ -5,19 +5,20 @@
 ###### Refactoring procedural to OO in steps
 * Step 1 make a new class and module and import it.
     1. Navigate to your class folder.
-    2. Create `xlsconv.py`.
-    3. Edit xlsconv.py and add a class stub with pass.
+    2. `cd ..` if your in the homework directory.
+    3. Create `xlsconv.py`.
+    4. Edit xlsconv.py and add a class stub with pass.
 
         ```python
         class XlsConv(object):
             pass
         ```
-    4. Edit csv_to_xlsx.py and import the class.
+    5. Edit csv_to_xlsx.py and import the class.
 
         ```python
         from xlsconv import XlsConv
         ```
-    5. Run the class and double check nothing broke.
+    6. Run the class and double check nothing broke.
 
         ```bash
         python csv_to_xlsx.py src_file.csv src_file.xlsx
