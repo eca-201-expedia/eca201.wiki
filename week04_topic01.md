@@ -31,7 +31,7 @@
         dir()
         hello()
         ```
-    * When imports complete it is as if the code was written in the current module.
+    * Importing is as if the code was written in the current module.
 
 ***
 
