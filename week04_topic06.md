@@ -3,42 +3,43 @@
 > One of the advantages of building a class is sharing data internally with functionality (methods). This reduces the amount of parameter passing. In the last section we isolated the methods into stateless input/output solutions, now we are going to internalize the class specific data in an object and only expose parameters to external data points. For example data the user needs to specify for that method.
 
 ###### xlsconv.py
-    ```python
-    import csv
-    from openpyxl import Workbook
-    from openpyxl.cell import get_column_letter
-    import sys
+```python
+import csv
+from openpyxl import Workbook
+from openpyxl.cell import get_column_letter
+import sys
 
-    class XlsConv(object):
+class XlsConv(object):
 
-        def __init__(self):
-            pass
+    def __init__(self):
+        pass
 
-        def create_reader(self, src_file):
-            f = open(r'{0}'.format(src_file), 'rU')
-            return csv.reader(f)
+    def create_reader(self, src_file):
+        f = open(r'{0}'.format(src_file), 'rU')
+        return csv.reader(f)
 
-        def create_workbook(self, title):
-            wb = Workbook()
-            ws = wb.worksheets[0]
-            ws.title = title
-            return (wb, ws)
+    def create_workbook(self, title):
+        wb = Workbook()
+        ws = wb.worksheets[0]
+        ws.title = title
+        return (wb, ws)
 
-        def convert(self, src_file, tgt_file, ws, reader):
-            print "The source file is %s" % src_file
-            print "The target file is %s" % tgt_file
+    def convert(self, src_file, tgt_file, ws, reader):
+        print "The source file is %s" % src_file
+        print "The target file is %s" % tgt_file
 
-            print "Begin converting to xlsx..."
-            for row_index, row in enumerate(reader):
-                 for column_index, cell in enumerate(row):
-                     column_letter = get_column_letter((column_index + 1)).
-                     ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
-            return ws
+        print "Begin converting to xlsx..."
+        for row_index, row in enumerate(reader):
+             for column_index, cell in enumerate(row):
+                 column_letter = get_column_letter((column_index + 1)).
+                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+        return ws
 
-        def save_workbook(self, wb, tgt_file):
-            wb.save(filename=tgt_file)
-            retrun wb
-    ```
+    def save_workbook(self, wb, tgt_file):
+        wb.save(filename=tgt_file)
+        retrun wb
+```
+
 
 
 
