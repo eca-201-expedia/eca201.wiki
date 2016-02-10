@@ -43,6 +43,8 @@
     ```
 
 * The first step in transforming the list of methods into a class is wrap it in a class.
+* In this step just add as `self, ` the first parameter to all the functions.
+* This converts them from *functions* to *class methods*.
 * So wrapping in a class.
 
     ```python
