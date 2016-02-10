@@ -46,6 +46,11 @@
 * So wrapping in a class.
 
     ```python
+    import csv
+    from openpyxl import Workbook
+    from openpyxl.cell import get_column_letter
+    import sys
+
     class XlsConv(object):
 
         def __init__(self):
