@@ -116,8 +116,16 @@ class XlsConv:
 1. Create a workbook.
 2. Get the first worksheet from the workbook.
 3. Set the title.
-4. Continue to following slides for function implementations.
+4. cp/pst the reader code to the reader function.
+5. Fix parameters.
+6. cp/pst the save code to the save function.
+7. Fix parameters.
+8. cp/pst the foo loop to the into the convert function.
+9. Fix Parameters.
 
+* Start testing and verify the fixes.
+* Since we hacked the thing to pieces then glued it back together, it may be bug squashing.
+* At this level for a small script thats ok!
 * This exercise represents the end goal for our refactor to an OO style. 
 * We'll go back in time now and transform the original code to this.
 
