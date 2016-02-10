@@ -33,6 +33,12 @@
         from openpyxl.cell import get_column_letter
         import sys
         ```
+    * Class Stub
+
+        ```python
+        class XlsConv(object):
+            pass
+        ```
     * Move the logic below the class stub.
 
         ```python
