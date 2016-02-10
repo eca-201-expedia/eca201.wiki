@@ -54,7 +54,7 @@ class XlsConv(object):
     * wb -> new from the openpyxl library.
     * ws -> from the wb.
     * reader -> from a file handle on the src_file.
-* The only things we really need from the user is the src/tgt filenames.
+* The only things we really need from the user are the src/tgt filenames.
 * Everything else can be internal to the class.
 * First remove the src_file, tgt_file from the methods and add as parameters to the init method.
 ```python
