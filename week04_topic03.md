@@ -25,7 +25,7 @@
 * The point of this step is to verify the import wires together before adding complexity.
 * Step 2 Move all the logic and external imports to module.
     * Move the following code blocks to the class.
-    * Imports
+    * Move the imports above the class stub.
 
         ```python
         import csv
@@ -33,7 +33,7 @@
         from openpyxl.cell import get_column_letter
         import sys
         ```
-    * Logic
+    * Move the logic below the class stub.
 
         ```python
         dest_filename = r"{0}".format(tgt_file)
