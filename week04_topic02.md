@@ -107,6 +107,17 @@ class XlsConv:
         self.save_file(#fixme)
 ```
 
+###### Part 1: fix up script module
+1. Implement the import of the class from xlsconv.py in csv_to_xlsx.py
+2. Create a new instance of XlsConv passing in the required args.
+3. Make a call to `convert` on the new instance.
+
+###### Part 2: fix up class module, its now a **library**
+1. Create a workbook.
+2. Get the first worksheet from the workbook.
+3. Set the title.
+4. Continue to following slides for function implementations.
+
 * This exercise represents the end goal for our refactor to an OO style. 
 * We'll go back in time now and transform the original code to this.
 
