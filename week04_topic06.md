@@ -70,7 +70,7 @@ class XlsConv(object):
         self._tgt_file = tgt_file
 
     def create_reader(self):
-        f = open(r'{0}'.format(self.src_file), 'rU')
+        f = open(r'{0}'.format(self._src_file), 'rU')
         return csv.reader(f)
 
     def create_workbook(self, title):
