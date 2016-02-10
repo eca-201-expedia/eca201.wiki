@@ -22,6 +22,7 @@
         ```bash
         python csv_to_xlsx.py src_file.csv src_file.xlsx
         ```
+* The point of this step is to verify the import wires together before adding complexity.
 * Step 2 Move all the logic and external imports to module.
     * Move the following the code blocks to the class.
     * Imports
