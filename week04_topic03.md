@@ -24,7 +24,7 @@
         ```
 * The point of this step is to verify the import wires together before adding complexity.
 * Step 2 Move all the logic and external imports to module.
-    * Move the following the code blocks to the class.
+    * Move the following code blocks to the class.
     * Imports
 
         ```python
