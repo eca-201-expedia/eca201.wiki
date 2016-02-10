@@ -100,7 +100,44 @@ class XlsConv(object):
     * wb -> new from the openpyxl library.
     * ws -> from the wb.
     * reader -> from a file handle on the src_file.
+* The create workbook method is interesting when you refactor it.
+* Its cleaner to give up on this method and just assign these objects in the init method.
+* Also, the reader needs to be added in init.
+```python
+import csv
+from openpyxl import Workbook
+from openpyxl.cell import get_column_letter
+import sys
 
+class XlsConv(object):
+
+    def __init__(self, src_file, tgt_file):
+        self._src_file = src_file
+        self._tgt_file = tgt_file
+        self._wb = Workbook()
+        self._ws = self._wb.worksheets[0]
+        self._ws.title = "output"
+
+
+    def create_reader(self):
+        f = open(r'{0}'.format(self._src_file), 'rU')
+        return csv.reader(f)
+
+    def convert(self, ws, reader):
+        print "The source file is %s" % self._src_file
+        print "The target file is %s" % self._tgt_file
+
+        print "Begin converting to xlsx..."
+        for row_index, row in enumerate(reader):
+             for column_index, cell in enumerate(row):
+                 column_letter = get_column_letter((column_index + 1)).
+                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+        return ws
+
+    def save_workbook(self, wb):
+        wb.save(filename=self._tgt_file)
+        retrun wb
+```
 ***
 
 [[ Prev | week04_topic05 ]] | [[ Next | week04_topic07 ]]
