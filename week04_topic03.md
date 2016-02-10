@@ -144,6 +144,10 @@
     wb.save(filename = dest_filename)
     ```
 
+* Run it again.
+* Nothing should break.
+* Its important to keep running everything to make sure you are still *green*.
+
 ***
 
 [[ Prev | week04_topic02 ]] | [[ Next | week04_topic04 ]]
