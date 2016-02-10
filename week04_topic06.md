@@ -40,8 +40,60 @@ class XlsConv(object):
         retrun wb
 ```
 
+* We'll start by looking at all the parameters
+    * src_file
+    * title
+    * tgt_file
+    * ws
+    * reader
+    * wb
+* Now where do we expect these things to come from?
+    * src_file -> from the creator of the instance.
+    * tgt_file -> from the creator of the instance.
+    * title -> optionally from the creator of the instance.
+    * wb -> new from the openpyxl library.
+    * ws -> from the wb.
+    * reader -> from a file handle on the src_file.
+* The only things we really need from the user is the src/tgt filenames.
+* Everything else can be internal to the class.
+* First remove the src_file, tgt_file from the methods and add as parameters to the init method.
+```python
+import csv
+from openpyxl import Workbook
+from openpyxl.cell import get_column_letter
+import sys
 
+class XlsConv(object):
 
+    def __init__(self, src_file, tgt_file):
+        self._src_file = src_file
+        self._tgt_file = tgt_file
+
+    def create_reader(self):
+        f = open(r'{0}'.format(self.src_file), 'rU')
+        return csv.reader(f)
+
+    def create_workbook(self, title):
+        wb = Workbook()
+        ws = wb.worksheets[0]
+        ws.title = title
+        return (wb, ws)
+
+    def convert(self, ws, reader):
+        print "The source file is %s" % self._src_file
+        print "The target file is %s" % self._tgt_file
+
+        print "Begin converting to xlsx..."
+        for row_index, row in enumerate(reader):
+             for column_index, cell in enumerate(row):
+                 column_letter = get_column_letter((column_index + 1)).
+                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+        return ws
+
+    def save_workbook(self, wb):
+        wb.save(filename=self._tgt_file)
+        retrun wb
+```
 
 
 ***
