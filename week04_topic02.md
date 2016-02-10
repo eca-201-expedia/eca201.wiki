@@ -107,6 +107,9 @@ class XlsConv:
         self.save_file(#fixme)
 ```
 
+* This exercise represents the end goal for our refactor to an OO style. 
+* We'll go back in time now and transform the original code to this.
+
 ***
 
 [[ Prev | week04_topic01 ]] | [[ Next | week04_topic03 ]]
