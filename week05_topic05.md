@@ -44,7 +44,7 @@ class XlsConv(object):
 
 ###### Enhancement ideas
 * Default target file to change the extension from csv to xlsx.
-* Handle a list of csvs of the same type in a directory.
+* Handle a list of csvs of the same type in the current directory.
 * Handle a src directory and a target directory.
 
 
