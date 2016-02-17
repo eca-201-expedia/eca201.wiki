@@ -3,5 +3,5 @@
 * [[ Topic 02 | week05_topic02 ]] - Implementing method stubs
 * [[ Topic 03 | week05_topic03 ]] - Using class to organize and share data
 * [[ Topic 04 | week05_topic04 ]] - Refactoring unnecessary parameters in class methods
-* [[ Topic 05 | week05_topic05 ]] - 
+* [[ Topic 05 | week05_topic05 ]] - Enhancing the library
 * [[ Topic 06 | week05_topic06 ]] - 
