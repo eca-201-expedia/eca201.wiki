@@ -95,7 +95,7 @@ class XlsConv(object):
         retrun wb
 ```
 
-* Now where do we expect these things to come from?
+* Next lets examine what's left.
     * title -> optionally from the creator of the instance. --SKIP--
     * wb -> new from the openpyxl library.
     * ws -> from the wb.
