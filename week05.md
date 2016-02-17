@@ -5,4 +5,4 @@
 * [[ Topic 04 | week05_topic04 ]] - Refactoring unnecessary parameters in class methods
 * [[ Topic 05 | week05_topic05 ]] - Enhancing the library
 * [[ Topic 06 | week05_topic06 ]] - Overriding target with default value
-* [[ Topic 07 | week05_topic07 ]] - 
+* [[ Topic 07 | week05_topic07 ]] - Consuming multiple files in current directory
