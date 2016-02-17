@@ -39,6 +39,14 @@ class MultiConverter(object):
             csv_converter.convert()
 ```
 
+###### xlsconv.py
+```python
+from xlsconv import MultiConverter
+import sys
+
+MultiConv(sys.argv[1:])
+```
+
 
 ***
 
