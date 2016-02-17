@@ -70,7 +70,7 @@
         wb.save(filename = dest_filename)
         ```
 
-    * Looking at the steps we it seems we need to...
+    * Looking at the steps it seems we need to...
         1. Create a reader.
         2. Create a workbook and worksheet.
         3. Convert the file in a loop.
