@@ -1,5 +1,5 @@
 # Table of Contents - week 4
-* [[ Topic 01 | week04_topic01 ]] - Multi-file programming
+* [[ Topic 01 | week05_topic01 ]] - Multi-file programming
 * [[ Topic 02 | week04_topic02 ]] - Breaking back into openpyxl
 * [[ Topic 03 | week04_topic03 ]] - Converting procedural to OO
 * [[ Topic 04 | week04_topic04 ]] - Implementing method stubs
