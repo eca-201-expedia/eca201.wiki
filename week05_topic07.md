@@ -1,5 +1,14 @@
 ## Consuming multiple files in current directory
 
+###### Multiple files
+
+* For this enhancement I think its cleaner not to edit the current converter.
+* Instead we'll loop over incoming src_files and just run the original converter.
+* After succeeding with the tgt_file defaulter add the new MultiConverter class.
+* Create a new script file `csv_to_xlsx_multi.py`.
+* Import the `MultiConverter`
+* Use `sys.argv[1:]` so that you can pass many files.
+
 ###### xlsconv.py
 ```python
 import csv
@@ -15,42 +24,20 @@ class XlsConv(object):
         self._wb = create_workbook()
         self._reader = create_reader()
 
-    def create_workbook(self):
-        wb = Workbook()
-        ws = wb.worksheets[0]
-        ws.title = "output"
-        return wb
+ <snip>
 
-    def set_target(self, tgt_file):
-        if not tgt_file:
-            file_name, file_ext = os.path.splitext(self._src_file)
-            return file_name + ".xlsx"
-        else:
-            return tgt_file
+class MultiConverter(object):
 
-    def create_reader(self):
-        f = open(r'{0}'.format(self._src_file), 'rU')
-        return csv.reader(f)
-
-    def convert(self):
-        print "The source file is %s" % self._src_file
-        print "The target file is %s" % self._tgt_file
-        ws = self._wb.worksheets[0]
-
-        print "Begin converting to xlsx..."
-        for row_index, row in enumerate(self._reader):
-             for column_index, cell in enumerate(row):
-                 column_letter = get_column_letter((column_index + 1)).
-                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
-
-    def save_workbook(self):
-        self._wb.save(filename=self._tgt_file)
+    def __init__(self, *src_files):
+    """
+    Note that you cannot specify the tgt_file at this point. 
+    Its worth noting that this new class depends on 
+    the version of XlsConv that has tgt_file=None capability.
+    """
+        for src_file in src_files:
+            csv_converter = XlsConv(src_file)
+            csv_converter.convert()
 ```
-
-###### Enhancement ideas
-* Default target file to change the extension from csv to xlsx.
-* Handle a list of csvs of the same type in the current directory.
-* Handle a src directory and a target directory.
 
 
 ***
