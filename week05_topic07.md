@@ -1,4 +1,4 @@
-## Overriding target with default value
+## Consuming multiple files in current directory
 
 ###### xlsconv.py
 ```python
