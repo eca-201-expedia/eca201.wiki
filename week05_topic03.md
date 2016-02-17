@@ -10,7 +10,15 @@
 * `csv_to_xlsx.py`
 
     ```python
-    
+    import sys
+    from xlsconv import XlsConv
+    src_file = sys.argv[1]
+    tgt_file = sys.argv[2]
+
+    conv = XlsConv(src_file, tgt_file)
+    conv.convert()
+
+    print "Success!"
     ```
 
 * `xlsconv.py`
