@@ -101,7 +101,8 @@ class XlsConv(object):
     * ws -> from the wb.
     * reader -> from a file handle on the src_file.
 * The create workbook method is interesting when you refactor it.
-* Its cleaner to give up on this method and just assign these objects in the init method.
+* Since a worksheet is an element of a workbook its ok to only hold onto the workbook.
+* When a worksheet needs to be worked on we can reference it from within the workbook.
 * Also, the reader needs to be added in init.
 ```python
 import csv
@@ -114,10 +115,13 @@ class XlsConv(object):
     def __init__(self, src_file, tgt_file):
         self._src_file = src_file
         self._tgt_file = tgt_file
-        self._wb = Workbook()
-        self._ws = self._wb.worksheets[0]
-        self._ws.title = "output"
+        self._wb = create_workbook()
 
+    def create_workbook(self):
+        wb = Workbook()
+        ws = wb.worksheets[0]
+        ws.title = "output"
+        return wb
 
     def create_reader(self):
         f = open(r'{0}'.format(self._src_file), 'rU')
