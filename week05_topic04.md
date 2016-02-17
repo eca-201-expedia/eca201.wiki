@@ -116,6 +116,7 @@ class XlsConv(object):
         self._src_file = src_file
         self._tgt_file = tgt_file
         self._wb = create_workbook()
+        self._reader = create_reader()
 
     def create_workbook(self):
         wb = Workbook()
@@ -127,20 +128,19 @@ class XlsConv(object):
         f = open(r'{0}'.format(self._src_file), 'rU')
         return csv.reader(f)
 
-    def convert(self, ws, reader):
+    def convert(self):
         print "The source file is %s" % self._src_file
         print "The target file is %s" % self._tgt_file
+        ws = self._wb.worksheets[0]
 
         print "Begin converting to xlsx..."
-        for row_index, row in enumerate(reader):
+        for row_index, row in enumerate(self._reader):
              for column_index, cell in enumerate(row):
                  column_letter = get_column_letter((column_index + 1)).
                  ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
-        return ws
 
-    def save_workbook(self, wb):
-        wb.save(filename=self._tgt_file)
-        retrun wb
+    def save_workbook(self):
+        self._wb.save(filename=self._tgt_file)
 ```
 ***
 
