@@ -1,4 +1,4 @@
-## Using class to organize and share data
+## Using classes to organize and share data
 
 ###### Current layout
 * Files
