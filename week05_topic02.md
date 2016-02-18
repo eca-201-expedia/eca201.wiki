@@ -30,7 +30,6 @@
         return csv.reader(f)
     ```
 * Then we'll need to call the new method to keep it working.
-* This should still work end to end.
      ```python
     import csv
     from openpyxl import Workbook
