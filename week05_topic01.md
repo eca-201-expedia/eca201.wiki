@@ -18,10 +18,15 @@
         ```python
         from xlsconv import XlsConv
         ```
-    6. Run the class and double check nothing broke.
-
+    6. Run a python shell
+        * Import the class.
+        ```python
+        from xlsconv import XlsConv
+        ```
+        * Make sure it is in your namespace.
         ```bash
-        python csv_to_xlsx.py src_file.csv src_file.xlsx
+        >>> dir()
+        ['XlsConv', '__builtins__', '__doc__', '__name__', '__package__']
         ```
 * The point of this step is to verify the import wires together before adding complexity.
 * Step 2 Move all the logic and external imports to module.
