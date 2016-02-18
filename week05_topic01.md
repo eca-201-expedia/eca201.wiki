@@ -134,7 +134,7 @@
         pass
 
     src_file = "examp.csv"
-    tgt_file = "examp.csv"
+    tgt_file = "examp.xlsx"
 
     dest_filename = r"{0}".format(tgt_file)
 
