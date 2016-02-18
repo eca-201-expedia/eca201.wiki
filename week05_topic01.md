@@ -103,6 +103,14 @@
         ```
 
 * You should wind up with something that looks like...
+    * To make it easy to test, we'll hardcode a simple csv file.
+    * Save a file like this to `examp.csv`
+
+    ```
+    col1,col2,col3
+    val1,val2,val3
+    val4,val5,val6
+    ```
 
      ```python
     import csv
@@ -124,6 +132,9 @@
 
     def save_workbook():
         pass
+
+    src_file = "examp.csv"
+    tgt_file = "examp.csv"
 
     dest_filename = r"{0}".format(tgt_file)
 
