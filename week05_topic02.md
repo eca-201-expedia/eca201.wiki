@@ -4,11 +4,24 @@
 * Looking at the reader code.
 
     ```python
-    src_file = sys.argv[1]
+    dest_filename = r"{0}".format(tgt_file)
 
     f = open(r'{0}'.format(src_file), 'rU')
+
+    #csv.register_dialect('colons', delimiter=':')
+
+    #reader = csv.reader(f, dialect='colons')
     reader = csv.reader(f)
     ```
+* The `dest_filename` belongs with the save portion of the code.
+* Lets move it first.
+```python
+<snip>
+    dest_filename = r"{0}".format(tgt_file)
+
+    print "Saving the converted file..."
+    wb.save(filename = dest_filename)
+```
 * It looks like the method should roughly take a `src_file` and return a `reader`.
 
     ```python
