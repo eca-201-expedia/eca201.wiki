@@ -30,6 +30,12 @@
         return csv.reader(f)
     ```
 * Then we'll need to call the new method to keep it working.
+* Run the script and see if it generates an xlsx.
+    1. Navigate to the class.
+    2. Source your venv.
+    3. run `python csv_to_xlsx.py`.
+    4. Debug.
+ 
      ```python
     import csv
     from openpyxl import Workbook
@@ -79,7 +85,43 @@
         ws.title = title
         return (wb, ws)
     ```
-  
+
+* Now we'll call it in the script.
+     ```python
+    import csv
+    from openpyxl import Workbook
+    from openpyxl.cell import get_column_letter
+    import sys
+
+    class XlsConv(object):
+        pass
+
+    def create_reader(src_file):
+        f = open(r'{0}'.format(src_file), 'rU')
+        return csv.reader(f)
+
+    def create_workbook(title):
+        wb = Workbook()
+        ws = wb.worksheets[0]
+        ws.title = title
+        return (wb, ws)
+
+    def convert():
+        pass
+
+    def save_workbook():
+        pass
+
+    src_file = "examp.csv"
+    tgt_file = "examp.xlsx"
+
+    reader = create_reader(src_file)
+    wb, ws = create_workbook("worksheet_title")
+
+<snip>
+    ```
+* Re-run the script and verify it still works.
+
 ###### convert
 * Looking at the convert code.
 
