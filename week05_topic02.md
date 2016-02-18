@@ -151,6 +151,51 @@
         return ws
 
     ```
+
+* Now we'll call it in the script.
+     ```python
+    import csv
+    from openpyxl import Workbook
+    from openpyxl.cell import get_column_letter
+    import sys
+
+    class XlsConv(object):
+        pass
+
+    def create_reader(src_file):
+        f = open(r'{0}'.format(src_file), 'rU')
+        return csv.reader(f)
+
+    def create_workbook(title):
+        wb = Workbook()
+        ws = wb.worksheets[0]
+        ws.title = title
+        return (wb, ws)
+
+    def convert(src_file, tgt_file, ws, reader):
+        print "The source file is %s" % src_file
+        print "The target file is %s" % tgt_file
+
+        print "Begin converting to xlsx..."
+        for row_index, row in enumerate(reader):
+             for column_index, cell in enumerate(row):
+                 column_letter = get_column_letter((column_index + 1)) 
+                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+        return ws
+
+    def save_workbook():
+        pass
+
+    src_file = "examp.csv"
+    tgt_file = "examp.xlsx"
+
+    reader = create_reader(src_file)
+    wb, ws = create_workbook("worksheet_title")
+
+    ws = convert(src_file, tgt_file, ws, reader)
+
+<snip>
+    ```
 ###### save_workbook
 * Looking at the save code.
 
