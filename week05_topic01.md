@@ -80,7 +80,7 @@
         2. Create a workbook and worksheet.
         3. Convert the file in a loop.
         4. Save the file.
-    * Blocking out the methods in the class.
+    * Stubbing out the methods.
 
         ```python
         def create_reader():
@@ -111,17 +111,19 @@
     import sys
 
     class XlsConv(object):
-        def create_reader():
-            pass
+        pass
 
-        def create_workbook():
-            pass
+    def create_reader():
+        pass
 
-        def convert():
-            pass
+    def create_workbook():
+        pass
 
-        def save_workbook():
-            pass
+    def convert():
+        pass
+
+    def save_workbook():
+        pass
 
     dest_filename = r"{0}".format(tgt_file)
 
