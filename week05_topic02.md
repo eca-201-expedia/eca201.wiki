@@ -29,6 +29,37 @@
         f = open(r'{0}'.format(src_file), 'rU')
         return csv.reader(f)
     ```
+* Then we'll need to call the new method to keep it working.
+* This should still work end to end.
+     ```python
+    import csv
+    from openpyxl import Workbook
+    from openpyxl.cell import get_column_letter
+    import sys
+
+    class XlsConv(object):
+        pass
+
+    def create_reader(src_file):
+        f = open(r'{0}'.format(src_file), 'rU')
+        return csv.reader(f)
+
+    def create_workbook():
+        pass
+
+    def convert():
+        pass
+
+    def save_workbook():
+        pass
+
+    src_file = "examp.csv"
+    tgt_file = "examp.xlsx"
+
+    reader = create_reader(src_file)
+
+<snip>
+    ```
 
 ###### create_workbook
 * Looking at the workbook code.
