@@ -4,7 +4,11 @@
 
 ###### xlsconv.py
 ```python
-<snip>
+import csv
+from openpyxl import Workbook
+from openpyxl.cell import get_column_letter
+import sys
+
 
 class XlsConv(object):
 
