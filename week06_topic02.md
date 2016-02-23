@@ -65,7 +65,7 @@ ws = convert(src_file, tgt_file, ws, reader)
 save_workbook(wb, tgt_file)
 ```
 
-###### Moving functions into class as methods
+###### Cleaning up delegation
 * It was nice to use **delegation** at first with the steps
 
 ```python
