@@ -9,10 +9,8 @@ from openpyxl import Workbook
 from openpyxl.cell import get_column_letter
 import sys
 
-class XlsConv(object):
 
-    def __init__(self):
-        pass
+class XlsConv(object):
 
     def create_reader(self, src_file):
         f = open(r'{0}'.format(src_file), 'rU')
@@ -31,14 +29,132 @@ class XlsConv(object):
         print "Begin converting to xlsx..."
         for row_index, row in enumerate(reader):
              for column_index, cell in enumerate(row):
-                 column_letter = get_column_letter((column_index + 1)).
+                 column_letter = get_column_letter((column_index + 1)) 
                  ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
         return ws
 
     def save_workbook(self, wb, tgt_file):
-        wb.save(filename=tgt_file)
+        dest_filename = r"{0}".format(tgt_file)
+        wb.save(filename=dest_filename)
         return wb
+
+
+conv = XlsConv()
+
+def create_reader(src_file):
+    return conv.create_reader(src_file)
+
+def create_workbook(title):
+    return conv.create_workbook(title)
+
+def convert(src_file, tgt_file, ws, reader):
+    return conv.convert(src_file, tgt_file, ws, reader)
+
+
+def save_workbook(wb, tgt_file):
+    return conv.save_workbook(wb, tgt_file)
+
+src_file = "examp.csv"
+tgt_file = "examp.xlsx"
+
+reader = create_reader(src_file)
+wb, ws = create_workbook("worksheet_title")
+
+ws = convert(src_file, tgt_file, ws, reader)
+
+save_workbook(wb, tgt_file)
 ```
+
+* It was nice to use **delegation** at first with the steps
+
+```python
+conv = XlsConv()
+
+def create_reader(src_file):
+    return conv.create_reader(src_file)
+
+def create_workbook(title):
+    return conv.create_workbook(title)
+
+def convert(src_file, tgt_file, ws, reader):
+    return conv.convert(src_file, tgt_file, ws, reader)
+
+
+def save_workbook(wb, tgt_file):
+    return conv.save_workbook(wb, tgt_file)
+
+src_file = "examp.csv"
+tgt_file = "examp.xlsx"
+
+reader = create_reader(src_file)
+wb, ws = create_workbook("worksheet_title")
+
+ws = convert(src_file, tgt_file, ws, reader)
+
+save_workbook(wb, tgt_file)
+```
+
+* But now it would be nice to replace these calls with the class itself.
+* This can be done by moving the class to an `__init__` method.
+
+```python
+<snip>
+
+class XlsConv(object):
+
+    def __init__(self, src_file, tgt_file):
+        reader = self.create_reader(src_file)
+        wb, ws = self.create_workbook("worksheet_title")
+
+        ws = self.convert(src_file, tgt_file, ws, reader)
+
+        self.save_workbook(wb, tgt_file)
+
+    def create_reader(self, src_file):
+        f = open(r'{0}'.format(src_file), 'rU')
+        return csv.reader(f)
+
+    def create_workbook(self, title):
+        wb = Workbook()
+        ws = wb.worksheets[0]
+        ws.title = title
+        return (wb, ws)
+
+    def convert(self, src_file, tgt_file, ws, reader):
+        print "The source file is %s" % src_file
+        print "The target file is %s" % tgt_file
+
+        print "Begin converting to xlsx..."
+        for row_index, row in enumerate(reader):
+             for column_index, cell in enumerate(row):
+                 column_letter = get_column_letter((column_index + 1)) 
+                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+        return ws
+
+    def save_workbook(self, wb, tgt_file):
+        dest_filename = r"{0}".format(tgt_file)
+        wb.save(filename=dest_filename)
+        return wb
+
+src_file = "examp.csv"
+tgt_file = "examp.xlsx"
+
+conv = XlsConv(src_file, tgt_file)
+
+def create_reader(src_file):
+    return conv.create_reader(src_file)
+
+def create_workbook(title):
+    return conv.create_workbook(title)
+
+def convert(src_file, tgt_file, ws, reader):
+    return conv.convert(src_file, tgt_file, ws, reader)
+
+def save_workbook(wb, tgt_file):
+    return conv.save_workbook(wb, tgt_file)
+
+```
+
 
 * We'll start by looking at all the parameters
     * src_file
