@@ -1,6 +1,6 @@
-## Enhancing the library
+## Delving into the convert loop
 
-> The important thing to remember when working on the library is not to back yourself into a corner. If feature enhancements make the library too specialized so broader use cases don't work anymore then the value of a library starts to diminish. As a final exercise we'll look at ways to better the library.
+> Now that we've manipulated the free code to be leveraged as a library, its time to dissect the crucial logic. 
 
 ###### xlsconv.py
 ```python
