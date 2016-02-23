@@ -65,6 +65,7 @@ ws = convert(src_file, tgt_file, ws, reader)
 save_workbook(wb, tgt_file)
 ```
 
+###### Moving functions into class as methods
 * It was nice to use **delegation** at first with the steps
 
 ```python
@@ -155,6 +156,23 @@ def save_workbook(wb, tgt_file):
 
 ```
 
+* The delegates are dead so just delete them
+
+```python
+
+def create_reader(src_file):
+    return conv.create_reader(src_file)
+
+def create_workbook(title):
+    return conv.create_workbook(title)
+
+def convert(src_file, tgt_file, ws, reader):
+    return conv.convert(src_file, tgt_file, ws, reader)
+
+def save_workbook(wb, tgt_file):
+    return conv.save_workbook(wb, tgt_file)
+
+```
 
 * We'll start by looking at all the parameters
     * src_file
