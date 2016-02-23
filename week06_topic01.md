@@ -161,7 +161,7 @@ class XlsConv(object):
         wb = Workbook()
         ws = wb.worksheets[0]
         ws.title = title
-        return (wb, ws).
+        return (wb, ws)
 
     def convert(self, src_file, tgt_file, ws, reader):
         print "The source file is %s" % src_file
@@ -170,7 +170,7 @@ class XlsConv(object):
         print "Begin converting to xlsx..."
         for row_index, row in enumerate(reader):
              for column_index, cell in enumerate(row):
-                 column_letter = get_column_letter((column_index + 1)).
+                 column_letter = get_column_letter((column_index + 1)) 
                  ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
         return ws
 
@@ -191,8 +191,10 @@ def create_workbook(title):
 def convert(src_file, tgt_file, ws, reader):
     return conv.convert(src_file, tgt_file, ws, reader)
 
+
 def save_workbook(wb, tgt_file):
     return conv.save_workbook(wb, tgt_file)
+
 <snip>
 ```
 ***
