@@ -62,7 +62,90 @@ save_workbook(wb, tgt_file)
 * This converts them from *functions* to *class methods*.
 * We'll wrap them one at a time.
 
+###### Create Reader
+```python
+<snip>
 
+class XlsConv(object):
+
+    def create_reader(self, src_file):
+        f = open(r'{0}'.format(src_file), 'rU')
+        return csv.reader(f)
+
+conv = XlsConv()
+
+def create_reader(src_file):
+    return conv.create_reader(src_file)
+
+<snip>
+```
+
+###### Create Workbook
+```python
+<snip>
+
+class XlsConv(object):
+
+    def create_reader(self, src_file):
+        f = open(r'{0}'.format(src_file), 'rU')
+        return csv.reader(f)
+
+    def create_workbook(self, title):
+        wb = Workbook()
+        ws = wb.worksheets[0]
+        ws.title = title
+        return (wb, ws) 
+
+conv = XlsConv()
+
+def create_reader(src_file):
+    return conv.create_reader(src_file)
+
+def create_workbook(title):
+    return conv.create_workbook(title)
+<snip>
+```
+
+###### Convert
+```python
+<snip>
+
+class XlsConv(object):
+
+    def create_reader(self, src_file):
+        f = open(r'{0}'.format(src_file), 'rU')
+        return csv.reader(f)
+
+    def create_workbook(self, title):
+        wb = Workbook()
+        ws = wb.worksheets[0]
+        ws.title = title
+        return (wb, ws).
+
+    def convert(self, src_file, tgt_file, ws, reader):
+        print "The source file is %s" % src_file
+        print "The target file is %s" % tgt_file
+
+        print "Begin converting to xlsx..."
+        for row_index, row in enumerate(reader):
+             for column_index, cell in enumerate(row):
+                 column_letter = get_column_letter((column_index + 1)).
+                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+        return ws
+
+conv = XlsConv()
+
+def create_reader(src_file):
+    return conv.create_reader(src_file)
+
+def create_workbook(title):
+    return conv.create_workbook(title)
+
+def convert(src_file, tgt_file, ws, reader):
+    return conv.convert(src_file, tgt_file, ws, reader)
+
+<snip>
+```
     ```python
         import csv 
         from openpyxl import Workbook
