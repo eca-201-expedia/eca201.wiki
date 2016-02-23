@@ -4,42 +4,47 @@
 
 ###### xlsconv.py
 ```python
-import csv
-from openpyxl import Workbook
-from openpyxl.cell import get_column_letter
-import sys
+<snip>
 
 class XlsConv(object):
 
     def __init__(self, src_file, tgt_file):
         self._src_file = src_file
         self._tgt_file = tgt_file
-        self._wb = create_workbook()
-        self._reader = create_reader()
+        self._reader = self._create_reader()
+        self._wb, self._ws = self._create_workbook("worksheet_title")
 
-    def create_workbook(self):
-        wb = Workbook()
-        ws = wb.worksheets[0]
-        ws.title = "output"
-        return wb
+        self._convert()
+        self._save_workbook()
 
-    def create_reader(self):
+    def _create_reader(self):
         f = open(r'{0}'.format(self._src_file), 'rU')
         return csv.reader(f)
 
-    def convert(self):
+    def _create_workbook(self, title):
+        wb = Workbook()
+        ws = wb.worksheets[0]
+        ws.title = title
+        return (wb, ws)
+
+    def _convert(self):
         print "The source file is %s" % self._src_file
         print "The target file is %s" % self._tgt_file
-        ws = self._wb.worksheets[0]
 
         print "Begin converting to xlsx..."
         for row_index, row in enumerate(self._reader):
              for column_index, cell in enumerate(row):
-                 column_letter = get_column_letter((column_index + 1)).
-                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+                 column_letter = get_column_letter((column_index + 1)) 
+                 self._ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
 
-    def save_workbook(self):
-        self._wb.save(filename=self._tgt_file)
+    def _save_workbook(self):
+        dest_filename = r"{0}".format(self._tgt_file)
+        self._wb.save(filename=dest_filename)
+
+src_file = "examp.csv"
+tgt_file = "examp.xlsx"
+
+conv = XlsConv(src_file, tgt_file)
 ```
 
 ###### Enhancement ideas
