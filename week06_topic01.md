@@ -1,54 +1,52 @@
 ## Using classes to organize and share data
 
-###### Current layout
-* Files
+###### From last week `xlsconv.py`
 
-    ```bash
-    csv_to_xlsx.py
-    xlsconv.py
-    ```
-* `csv_to_xlsx.py`
+```python
+import csv
+from openpyxl import Workbook
+from openpyxl.cell import get_column_letter
+import sys
 
-    ```python
-    import sys
-    from xlsconv import XlsConv
-    src_file = sys.argv[1]
-    tgt_file = sys.argv[2]
+class XlsConv(object):
+    pass
 
-    conv = XlsConv(src_file, tgt_file)
-    conv.convert()
+def create_reader(src_file):
+    f = open(r'{0}'.format(src_file), 'rU')
+    return csv.reader(f)
 
-    print "Success!"
-    ```
+def create_workbook(title):
+    wb = Workbook()
+    ws = wb.worksheets[0]
+    ws.title = title
+    return (wb, ws)
 
-* `xlsconv.py`
+def convert(src_file, tgt_file, ws, reader):
+    print "The source file is %s" % src_file
+    print "The target file is %s" % tgt_file
 
-    ```python
-    def create_reader(src_file):
-        f = open(r'{0}'.format(src_file), 'rU')
-        return csv.reader(f)
+    print "Begin converting to xlsx..."
+    for row_index, row in enumerate(reader):
+         for column_index, cell in enumerate(row):
+             column_letter = get_column_letter((column_index + 1)) 
+             ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
+    return ws
 
-    def create_workbook(title):
-        wb = Workbook()
-        ws = wb.worksheets[0]
-        ws.title = title
-        return (wb, ws)
+def save_workbook(wb, tgt_file):
+    dest_filename = r"{0}".format(tgt_file)
+    wb.save(filename=dest_filename)
+    return wb
 
-    def convert(src_file, tgt_file, ws, reader):
-        print "The source file is %s" % src_file
-        print "The target file is %s" % tgt_file
+src_file = "examp.csv"
+tgt_file = "examp.xlsx"
 
-        print "Begin converting to xlsx..."
-        for row_index, row in enumerate(reader):
-             for column_index, cell in enumerate(row):
-                 column_letter = get_column_letter((column_index + 1)).
-                 ws.cell('%s%s'%(column_letter, (row_index + 1))).value = cell
-        return ws
+reader = create_reader(src_file)
+wb, ws = create_workbook("worksheet_title")
 
-    def save_workbook(wb, tgt_file):
-        wb.save(filename=tgt_file)
-        return wb
-    ```
+ws = convert(src_file, tgt_file, ws, reader)
+
+save_workbook(wb, tgt_file)
+```
 
 
 * The first step in transforming the list of methods into a class is to wrap it in a class.
