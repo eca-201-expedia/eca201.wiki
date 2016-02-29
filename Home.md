@@ -5,3 +5,4 @@
 * [[ Week 4 | week04 ]]
 * [[ Week 5 | week05 ]]
 * [[ Week 6 | week06 ]]
+* [[ Week 7 | week07 ]]
