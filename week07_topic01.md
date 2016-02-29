@@ -59,4 +59,4 @@ conv = XlsConv(src_file, tgt_file)
 
 ***
 
-[[ Prev | week07_topic01 ]] | [[ Next | week07_topic03 ]]
+[[ Next | week07_topic02 ]]
