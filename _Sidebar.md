@@ -6,3 +6,4 @@
 * [Week 4](https://github.com/eca-201-expedia/eca201/tree/master/week4) - [wiki](week04)
 * [Week 5](https://github.com/eca-201-expedia/eca201/tree/master/week5) - [wiki](week05)
 * [Week 6](https://github.com/eca-201-expedia/eca201/tree/master/week6) - [wiki](week06)
+* [Week 7](https://github.com/eca-201-expedia/eca201/tree/master/week7) - [wiki](week07)
