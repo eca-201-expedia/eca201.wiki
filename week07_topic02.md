@@ -55,4 +55,4 @@ class XlsConv(object):
 
 ***
 
-[[ Prev | week07_topic01 ]] | [[ Next | week07_topic03 ]]
+[[ Prev | week07_topic01 ]]
