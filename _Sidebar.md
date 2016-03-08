@@ -1,4 +1,4 @@
-* [py201](https://github.com/mschober/eca201) - [wiki](Home)
+* [py201](../eca201) - [wiki](Home)
 * [python_koans](setup_python_koans)
 * [Week 1](../tree/master/week1) - [wiki](week01)
 * [Week 2](../tree/master/week2) - [wiki](week02)
